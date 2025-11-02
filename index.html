@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 잠대버 회장배-The Last War</title>
+    
+
+<script src="https://cdn.tailwindcss.com"></script>
+    
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Noto Sans KR 폰트를 기본으로 사용 */
+        body {
+            font-family: 'Noto Sans KR', 'Inter', sans-serif;
+            /* 아름다운 가을 골프장 배경 */
+            background-image: url('https://images.pexels.com/photos/164287/pexels-photo-164287.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        /* 콘텐츠를 담을 페이지 카드 스타일 (반투명) */
+        .page-card {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 0.75rem; /* 12px */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 1.5rem; /* 24px */
+        }
+        /* 메뉴 버튼 기본 스타일 (파스텔 톤) */
+        .menu-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 80px; /* 높이를 살짝 줄여 3x3이 잘 보이도록 */
+            font-size: 1.125rem; /* 18px */
+            font-weight: 700;
+            /* 텍스트 색상을 어둡게 하여 가독성 확보 */
+            color: #333;
+            border-radius: 0.75rem; /* 12px */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: all 0.2s ease-in-out;
+            text-align: center;
+            padding: 1rem;
+        }
+        .menu-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    
+
+<div class="min-h-screen w-full flex items-center justify-center p-4 bg-black/30">
+
+        <div class="max-w-2xl w-full">
+
+            
+
+<!-- ====================================================== -->
+            <!-- 1. 홈 메뉴 페이지 (기본) -->
+            <!-- ====================================================== -->
+            <div id="home-menu" class="w-full">
+                
+
+<div class="page-card text-center">
+                    <h1 class="text-3xl sm:text-4xl font-black text-green-800 mb-2">
+                        2025 잠대버 회장배-The Last War
+                    </h1>
+                    <h2 class="text-xl sm:text-2xl font-semibold text-green-600 mb-8">
+                        2025.11.14 솔라고CC
+                    </h2>
+
+                    
+
+<!-- 3x3 그리드 레이아웃 -->
+                    <div class="grid grid-cols-3 gap-4">
+                        
+                        <!-- 1. 회장배 일정 -->
+                        <button onclick="showPage('page-schedule')" class="menu-button bg-teal-200 hover:bg-teal-300 text-teal-800">
+                            회장배 일정
+                        </button>
+                        
+                        <!-- 2. 차량 탑승 장소 -->
+                        <button onclick="showPage('page-bus')" class="menu-button bg-sky-200 hover:bg-sky-300 text-sky-800">
+                            차량 탑승 장소
+                        </button>
+
+                        <!-- 3. 스타크래프트 (링크) -->
+                        <a href="https://naver.me/FbqZWfTf" target="_blank" rel="noopener noreferrer" class="menu-button bg-rose-200 hover:bg-rose-300 text-rose-800">
+                            Star Craft - Dady War
+                        </a>
+
+                        <!-- 4. 라이브 스코어 -->
+                        <button onclick="showPage('page-score')" class="menu-button bg-violet-200 hover:bg-violet-300 text-violet-800">
+                            라이브 스코어
+                        </button>
+                        
+                        <!-- 5. 조편성 오전 -->
+                        <button onclick="showPage('page-morning')" class="menu-button bg-emerald-200 hover:bg-emerald-300 text-emerald-800">
+                            조편성 오전
+                        </button>
+                        
+                        <!-- 6. 조편성 오후 -->
+                        <button onclick="showPage('page-afternoon')" class="menu-button bg-amber-200 hover:bg-amber-300 text-amber-800">
+                            조편성 오후
+                        </button>
+
+                        <!-- 7. 운영진 연락처 -->
+                        <button onclick="showPage('page-contacts')" class="menu-button bg-cyan-200 hover:bg-cyan-300 text-cyan-800">
+                            운영진 연락처 📞
+                        </button>
+
+                        <!-- 8. 코스 소개 (링크) -->
+                        <a href="https://smartscore.kr/short/?1719b7dd2" target="_blank" rel="noopener noreferrer" class="menu-button bg-pink-200 hover:bg-pink-300 text-pink-800">
+                            솔라고CC 코스 소개
+                        </a>
+
+                        <!-- 9. 협찬품 소개 -->
+                        <button onclick="showPage('page-sponsors')" class="menu-button bg-orange-200 hover:bg-orange-300 text-orange-800">
+                            협찬품 소개
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            
+
+<!-- ====================================================== -->
+            <!-- 2. 회장배 일정 페이지 (숨겨짐) -->
+            <!-- ====================================================== -->
+            <div id="page-schedule" class="page-card w-full hidden page-content">
+                <h2 class="text-2xl font-bold text-gray-800 mb-8 text-center">회장배 일정</h2>
+                
+                <div class="relative pl-8 space-y-6 border-l-2 border-gray-300">
+                    
+                    <!-- 1. 출발 -->
+                    <div class="relative">
+                        <span class="absolute -left-11 top-1 flex items-center justify-center w-6 h-6 bg-blue-500 rounded-full text-white font-bold">1</span>
+                        <h3 class="font-semibold text-lg text-gray-800">오전 4:15 엘스 출발</h3>
+                    </div>
+
+                    <!-- 2. 아침 식사 -->
+                    <div class="relative">
+                        <span class="absolute -left-11 top-1 flex items-center justify-center w-6 h-6 bg-blue-500 rounded-full text-white font-bold">2</span>
+                        <h3 class="font-semibold text-lg text-gray-800">솔라고CC 도착 후 아침 식사</h3>
+                    </div>
+
+                    <!-- 3. 오전 라운딩 -->
+                    <div class="relative">
+                        <span class="absolute -left-11 top-1 flex items-center justify-center w-6 h-6 bg-blue-500 rounded-full text-white font-bold">3</span>
+                        <h3 class="font-semibold text-lg text-gray-800">오전 18홀 샷건 방식 진행</h3>
+                        <p class="text-gray-600">인코스 아웃코스 각각 7개조</p>
+                    </div>
+
+                    <!-- 4. 점심 식사 -->
+                    <div class="relative">
+                        <span class="absolute -left-11 top-1 flex items-center justify-center w-6 h-6 bg-blue-500 rounded-full text-white font-bold">4</span>
+                        <h3 class="font-semibold text-lg text-gray-800">점심 식사</h3>
+                        <div class="mt-2 p-3 bg-red-100 border-l-4 border-red-500 text-red-800 rounded-lg">
+                            <p class="font-bold">주의!!!</p>
+                            <p>오후 라운딩 <span class="font-bold">[같은 조]</span> 끼리 식사 필수</p>
+                        </div>
+                    </div>
+
+                    <!-- 5. 오후 라운딩 -->
+                    <div class="relative">
+                        <span class="absolute -left-11 top-1 flex items-center justify-center w-6 h-6 bg-blue-500 rounded-full text-white font-bold">5</span>
+                        <h3 class="font-semibold text-lg text-gray-800">오후 18홀 샷건 방식 진행</h3>
+                        <p class="text-gray-600">인코스 아웃코스 각각 7개조</p>
+                    </div>
+
+                    <!-- 6. 파티 -->
+                    <div class="relative">
+                        <span class="absolute -left-11 top-1 flex items-center justify-center w-6 h-6 bg-blue-500 rounded-full text-white font-bold">6</span>
+                        <h3 class="font-semibold text-lg text-gray-800">라운딩 종료 후 파티</h3>
+                        <p class="text-gray-600">씻고 짐 챙겨서 모입니다.</p>
+                        <div class="mt-2 p-3 bg-yellow-100 border-l-4 border-yellow-500 text-yellow-800 rounded-lg">
+                            <p class="font-bold">주의!! ❤️</p>
+                            <p>1,2호차 담당자들은 각 차량 캐디백 차량에 실어두고 파티장으로</p>
+                        </div>
+                    </div>
+
+                    <!-- 7. 귀가 -->
+                    <div class="relative">
+                        <span class="absolute -left-11 top-1 flex items-center justify-center w-6 h-6 bg-blue-500 rounded-full text-white font-bold">7</span>
+                        <h3 class="font-semibold text-lg text-gray-800">파티 종료 후 집으로</h3>
+                        <p class="text-gray-600">출발 예상시간 추후공지</p>
+                    </div>
+                </div>
+
+                <!-- 뒤로가기 버튼 -->
+                <button onclick="goHome()" class="mt-10 w-full bg-gray-500 hover:bg-gray-600 text-white font-bold py-3 px-4 rounded-lg transition duration-200">
+                    처음으로
+                </button>
+            </div>
+
+            <!-- ====================================================== -->
+            <!-- 3. 차량 탑승 장소 페이지 (숨겨짐) -->
+            <!-- ====================================================== -->
+            <div id="page-bus" class="page-card w-full hidden page-content">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">차량 탑승 장소</h2>
+                
+                <div class="space-y-6 text-gray-700">
+                    <!-- 1호차 -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-blue-700 mb-3 border-b-2 border-blue-200 pb-2">
+                            ① 1호차 남/북
+                        </h3>
+                        <ul class="space-y-2 list-disc list-inside">
+                            <li>
+                                <span class="font-semibold">오전 4:00 (144동 앞)</span><br>
+                                담당: 김지효, 이서콩, 유규현
+                            </li>
+                            <li>
+                                <span class="font-semibold">오전 4:10 (롯데슈퍼 앞)</span><br>
+                                담당: 차병건, 송민욱, 김재하
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 2호차 -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-green-700 mb-3 border-b-2 border-green-200 pb-2">
+                            ② 2호차 동/서
+                        </h3>
+                        <ul class="space-y-2 list-disc list-inside">
+                            <li>
+                                <span class="font-semibold">오전 4:00 (동문 앞)</span><br>
+                                담당: 홍제민, 권은구, 권수냥
+                            </li>
+                            <li>
+                                <span class="font-semibold">오전 4:10 (서문 앞)</span><br>
+                                담당: 오원석, 홍진우, 전슬기
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 주의사항 -->
+                <div class="mt-8 p-4 bg-yellow-100 border-l-4 border-yellow-500 text-yellow-800 rounded-lg">
+                    <p class="font-semibold">
+                        각 담당자는 탑승 5분 전까지 미 도착자 파악 후 전화, 호차별 인원 파악
+                    </p>
+                </div>
+
+                <!-- 뒤로가기 버튼 -->
+                <button onclick="goHome()" class="mt-8 w-full bg-gray-500 hover:bg-gray-600 text-white font-bold py-3 px-4 rounded-lg transition duration-200">
+                    처음으로
+                </button>
+            </div>
+
+            <!-- ====================================================== -->
+            <!-- 4. 조편성 오전 페이지 (숨겨짐) -->
+            <!-- ====================================================== -->
+            <div id="page-morning" class="page-card w-full hidden page-content">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">조편성 (오전)</h2>
+                
+                <div class="space-y-6 max-h-[60vh] overflow-y-auto">
+                    <!-- 오전 OUT 조 -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-blue-700 mb-3 border-b-2 border-blue-200 pb-2">
+                            [ 오전 OUT ]
+                        </h3>
+                        <div class="space-y-2">
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">가:</span> 김광수, 김경호, 안갑수, 배성민</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">나:</span> 김남진, 김주환, 김지훈</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">다:</span> 권순향, 백원일, 오동학, 도정욱</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">라:</span> 유규현, 안성훈, 홍진우</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">마:</span> 백찬기, 김병학, 김정호, 손원익</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">바:</span> 차병건, 공준하, 조혁진</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">사:</span> 손재돈, 홍제민, 이준석, 김진곤</p>
+                        </div>
+                    </div>
+
+                    <!-- 오전 IN 조 -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-green-700 mb-3 border-b-2 border-green-200 pb-2">
+                            [ 오전 IN ]
+                        </h3>
+                        <div class="space-y-2">
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">아:</span> 김범기, 이홍석, 반세현, 성현주</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">자:</span> 한규봉, 신요한, 김서암</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">차:</span> 박내춘, 나종운, 송민욱, 김지효</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">카:</span> 김재하, 권은구, 심정욱</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">타:</span> 박재찬, 장선호, 전슬기, 김현도</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">파:</span> 이경원, 이원균, 황재민</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">하:</span> 양해권, 공성배, 오원석, 정준희</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 뒤로가기 버튼 -->
+                <button onclick="goHome()" class="mt-8 w-full bg-gray-500 hover:bg-gray-600 text-white font-bold py-3 px-4 rounded-lg transition duration-200">
+                    처음으로
+                </button>
+            </div>
+
+            <!-- ====================================================== -->
+            <!-- 5. 조편성 오후 페이지 (숨겨짐) -->
+            <!-- ====================================================== -->
+            <div id="page-afternoon" class="page-card w-full hidden page-content">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">조편성 (오후)</h2>
+                
+                <div class="space-y-6 max-h-[60vh] overflow-y-auto">
+                    <!-- 오후 OUT 조 -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-blue-700 mb-3 border-b-2 border-blue-200 pb-2">
+                            [ 오후 OUT ]
+                        </h3>
+                        <div class="space-y-2">
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">가:</span> 안성훈, 김재하, 오원석, 김주환</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">나:</span> 이홍석, 배성민, 김진곤</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">다:</span> 김지효, 유규현, 차병건, 황재민</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">라:</span> 홍제민, 박내춘, 권순향</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">마:</span> 홍진우, 박재찬, 권은구, 신요한</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">바:</span> 송민욱, 손재돈, 전슬기</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">사:</span> 나종운, 김남진, 김정호, 정준희</p>
+                        </div>
+                    </div>
+
+                    <!-- 오후 IN 조 -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-green-700 mb-3 border-b-2 border-green-200 pb-2">
+                            [ 오후 IN ]
+                        </h3>
+                        <div class="space-y-2">
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">아:</span> 공준하, 김병학, 공성배, 이준석</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">자:</span> 백원일, 안갑수, 김현도</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">차:</span> 김경호, 한규봉, 장선호, 김범기</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">카:</span> 도정욱, 이경원, 김광수</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">타:</span> 조혁진, 성현주, 오동학, 양해권</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">파:</span> 이원균, 손원익, 반세현</p>
+                            <p class="text-gray-700 p-2 rounded bg-gray-50"><span class="font-semibold text-lg w-8 inline-block">하:</span> 김지훈, 백찬기, 김서암, 심정욱</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 뒤로가기 버튼 -->
+                <button onclick="goHome()" class="mt-8 w-full bg-gray-500 hover:bg-gray-600 text-white font-bold py-3 px-4 rounded-lg transition duration-200">
+                    처음으로
+                </button>
+            </div>
+
+            <!-- ====================================================== -->
+            <!-- 6. 라이브 스코어 페이지 (숨겨짐) -->
+            <!-- ====================================================== -->
+            <div id="page-score" class="page-card w-full hidden page-content">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">라이브 스코어</h2>
+                
+                <div class="text-center text-gray-600 p-8 bg-gray-50 rounded-lg min-h-[200px] flex items-center justify-center">
+                    <p>라이브 스코어 URL이 준비되는 대로 여기에 연결됩니다.</p>
+                </div>
+
+                <!-- 뒤로가기 버튼 -->
+                <button onclick="goHome()" class="mt-8 w-full bg-gray-500 hover:bg-gray-600 text-white font-bold py-3 px-4 rounded-lg transition duration-200">
+                    처음으로
+                </button>
+            </div>
+
+            <!-- ====================================================== -->
+            <!-- 7. 운영진 연락처 페이지 (숨겨짐) -->
+            <!-- ====================================================== -->
+            <div id="page-contacts" class="page-card w-full hidden page-content">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">운영진 연락처 📞</h2>
+                
+                <div class="space-y-4">
+                    
+                    <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg shadow-sm">
+                        <div>
+                            <p class="text-lg font-semibold text-gray-800">양회장</p>
+                            <p class="text-gray-600">010-8551-4563</p>
+                        </div>
+                        <a href="tel:010-8551-4563" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg transition duration-200">
+                            전화
+                        </a>
+                    </div>
+
+                    <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg shadow-sm">
+                        <div>
+                            <p class="text-lg font-semibold text-gray-800">효운장</p>
+                            <p class="text-gray-600">010-8250-7558</p>
+                        </div>
+                        <a href="tel:010-8250-7558" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg transition duration-200">
+                            전화
+                        </a>
+                    </div>
+
+                    <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg shadow-sm">
+                        <div>
+                            <p class="text-lg font-semibold text-gray-800">차운장</p>
+                            <p class="text-gray-600">010-4491-5246</p>
+                        </div>
+                        <a href="tel:010-4491-5246" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg transition duration-200">
+                            전화
+                        </a>
+                    </div>
+
+                    <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg shadow-sm">
+                        <div>
+                            <p class="text-lg font-semibold text-gray-800">규운장</p>
+                            <p class="text-gray-600">010-5149-3388</p>
+                        </div>
+                        <a href="tel:010-5149-3388" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg transition duration-200">
+                            전화
+                        </a>
+                    </div>
+
+                    <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg shadow-sm">
+                        <div>
+                            <p class="text-lg font-semibold text-gray-800">서콩총</p>
+                            <p class="text-gray-600">010-9508-1176</p>
+                        </div>
+                        <a href="tel:010-9508-1176" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg transition duration-200">
+                            전화
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- 뒤로가기 버튼 -->
+                <button onclick="goHome()" class="mt-8 w-full bg-gray-500 hover:bg-gray-600 text-white font-bold py-3 px-4 rounded-lg transition duration-200">
+                    처음으로
+                </button>
+            </div>
+            
+            <!-- ====================================================== -->
+            <!-- 8. 협찬품 소개 페이지 (숨겨짐) -->
+            <!-- ====================================================== -->
+            <div id="page-sponsors" class="page-card w-full hidden page-content">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">협찬품 소개</h2>
+                
+                <!-- 스크롤 가능한 영역 -->
+                <div class="space-y-3 max-h-[60vh] overflow-y-auto pr-2">
+                    <ol class="list-decimal list-inside text-gray-700 space-y-3">
+                        <li><span class="font-semibold">김경호</span> - 파우치 3개</li>
+                        <li><span class="font-semibold">권순향</span> - 순양주 1세트 (재벌집 막내아들 에디션)</li>
+                        <li><span class="font-semibold">윤치완</span> - 골프모자 3개</li>
+                        <li><span class="font-semibold">양해권</span> - Qi35 MAX 드라이버</li>
+                        <li><span class="font-semibold">송민욱</span> - 공주알밤 4kg 직접 현관문 배달</li>
+                        <li><span class="font-semibold">강태원</span> - 버버리 볼캡 (모자) 배달안댐!</li>
+                        <li><span class="font-semibold">백원일</span> - 엄마들이 싫어하는 자질구레 완구거리 장난감일체 / 60도 웻지</li>
+                        <li><span class="font-semibold">이원균</span> - 스투시 크로스백</li>
+                        <li><span class="font-semibold">이준석</span> - 브리지스톤 슈퍼 스트레이트 테크놀로지 3피스 골프공</li>
+                        <li><span class="font-semibold">양해권</span> - 루벨 4종세트 3개</li>
+                        <li><span class="font-semibold">오상우</span> - LUBELLE 클린 & 부스트 4종 세트 버블클렌징 클렌징밀크 클렌징패드 토너패드 수분 진정 세트 데일리 클렌징세트 3개</li>
+                        <li><span class="font-semibold">정현수</span> - Heb 아르기닌 에너지샷6000 30포 5세트</li>
+                        <li><span class="font-semibold">김범기</span> - 알로에젤(골프라운딩후 피부진정효과) 참여인원 전부 + 조니워커 블루 1병</li>
+                        <li><span class="font-semibold">구상진</span> ㅡ 경옥고4박스</li>
+                        <li><span class="font-semibold">안성훈</span> - 남자한테 참 좋은데 설명할 방법이 없는 그것 4곽</li>
+                        <li><span class="font-semibold">도정욱</span> - 캐나다 록키산맥 빙하꿀 1kgx3ea</li>
+                        <li><span class="font-semibold">김남진</span> - 레드와인 1병</li>
+                        <li><span class="font-semibold">김광수</span> - 발렌타인 30년</li>
+                        <li><span class="font-semibold">나종운</span> - 여명808</li>
+                        <li><span class="font-semibold">김지효</span> - 닷사이 조던 that병</li>
+                        <li><span class="font-semibold">홍제민</span> - 백화점상품권15만</li>
+                        <li><span class="font-semibold">전슬기</span> - 골프파우치</li>
+                        <li><span class="font-semibold">김주환</span> - 레드와인 1병, 녹용 한박스</li>
+                        <li><span class="font-semibold">김지훈</span> - 글렌모렌지 1병</li>
+                        <li><span class="font-semibold">공준하</span> - 워터픽 1개</li>
+                        <li><span class="font-semibold">박내춘</span> - sk 10상품권</li>
+                    </ol>
+                </div>
+
+                <!-- 뒤로가기 버튼 -->
+                <button onclick="goHome()" class="mt-8 w-full bg-gray-500 hover:bg-gray-600 text-white font-bold py-3 px-4 rounded-lg transition duration-200">
+                    처음으로
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    
+
+<!-- ====================================================== -->
+    <!-- JavaScript (페이지 전환 로직) -->
+    <!-- ====================================================== -->
+    <script>
+        // 모든 페이지 콘텐츠와 홈 메뉴를 선택합니다.
+        const pages = document.querySelectorAll('.page-content');
+        const homeMenu = document.getElementById('home-menu');
+
+        /**
+         * 특정 ID의 페이지만 보여주는 함수
+         * @param {string} pageId - 보여줄 페이지의 ID
+         */
+        function showPage(pageId) {
+            // 1. 홈 메뉴를 숨깁니다.
+            homeMenu.classList.add('hidden');
+            
+            // 2. 모든 페이지를 일단 숨깁니다.
+            pages.forEach(function(page) {
+                page.classList.add('hidden');
+            });
+
+            // 3. 요청된 ID의 페이지만 보여줍니다.
+            const targetPage = document.getElementById(pageId);
+            if (targetPage) {
+                targetPage.classList.remove('hidden');
+            }
+        }
+
+        /**
+         * 홈 메뉴로 돌아가는 함수
+         */
+        function goHome() {
+            // 1. 모든 페이지를 숨깁니다.
+            pages.forEach(function(page) {
+                page.classList.add('hidden');
+            });
+
+            // 2. 홈 메뉴를 다시 보여줍니다.
+            homeMenu.classList.remove('hidden');
+        }
+    </script>
+
+</body>
+</html>
